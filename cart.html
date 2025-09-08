@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store | Cart</title>
+    <link rel="icon" href="image/favicon.png">
+    <link rel="stylesheet" href="/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <!-- start header -->
+    <header>
+        <div class="top-header d-flex align-items-center py-2">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-6 col-md-4">
+                        <a href=""><img width="150px" src="/image/logo.png" alt="logo"></a>
+                    </div>
+
+                    <div class="col-6 col-md-4">
+                        <input type="text" class="form-control" placeholder="اكتب  المنتج للبحث عنه">
+                    </div>
+
+                    <div class="col-md-4 left-header d-flex align-items-center d-none d-lg-flex justify-content-end">
+
+                        <a data-bs-toggle="offcanvas" href="#cart" role="button" aria-controls="offcanvasExample">
+                            <span>السلة</span>
+                            <i class="fa-solid fa-cart-flatbed-suitcase"></i>
+                        </a>
+
+
+                        <a data-bs-toggle="offcanvas" href="#login" role="button" aria-controls="offcanvasExample">
+                            <span>الدخول</span>
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+
+                        <a href="">
+                            <span>المفضلة</span>
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-header">
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+                <div class="container">
+                    <!-- <a class="navbar-brand" href="#">Navbar</a> -->
+                    <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div>
+
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#cart">
+                            <i class=" fa-solid fa-cart-flatbed-suitcase"></i>
+                        </button>
+
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas" href="#login">
+                            <i class=" fa-solid fa-user"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link " href="category.html">الحواسيب</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الملابس</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">ادوات منزلية</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">ادوات بناء</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الاحذية</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">ادوات مكتبية</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- end header -->
+
+
+
+    <!-- start bunner -->
+    <section class="bunner">
+        <h1 class="category-title">سلة المشتريات</h1>
+    </section>
+    <!-- end bunner -->
+
+
+
+    <!-- start cart -->
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-md-8">
+
+                <div class="row row-cols-1 row-mini-card m-1">
+                <div class="col mini-card d-flex justify-content-around align-items-center px-3">
+                    <p class="cart-product-title">
+                    المنتج
+                    </p>
+
+                     
+                    <p>السعر</p>
+                    <p class="cart-product-title">
+                        الكمية
+                    </p>
+                    <p class="cart-product-title">الاجمالي</p>
+                </div>
+
+                <div class="col mini-card d-flex justify-content-around align-items-center px-3">
+                    <div class="d-flex align-items-center gap-2">
+                    <img class="img-fluid" style="width:60px;" src="image/product/h1.jpg" alt="">
+                    <p>سامسونج</p>
+                    </div>
+
+                     
+                    <p>250$</p>
+
+                    <div class="btn-group btn-quantity-mini">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+
+                    <p>500$</p>
+
+                </div>
+                
+
+                  <div class="col mini-card d-flex justify-content-around align-items-center px-3">
+                    <div class="d-flex align-items-center gap-2">
+                    <img class="img-fluid" style="width:60px;" src="image/product/ipone5.jpg" alt="">
+                    <p>ايفون</p>
+                    </div>
+
+                     
+                    <p>250$</p>
+
+                    <div class="btn-group btn-quantity-mini">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+
+                    <p>500$</p>
+
+                </div>
+
+
+
+                 <div class="col mini-card d-flex justify-content-around align-items-center px-3">
+                    <div class="d-flex align-items-center gap-2">
+                    <img class="img-fluid" style="width:60px;" src="image/product/watch1.jpeg" alt="">
+                    <p>ساعة</p>
+                    </div>
+
+                     
+                    <p>250$</p>
+
+                    <div class="btn-group btn-quantity-mini">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">3</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+
+                    <p>500$</p>
+
+                </div>
+
+                  <div class="col mini-card d-flex justify-content-around align-items-center px-3">
+                    <div class="d-flex align-items-center gap-2">
+                    <img class="img-fluid" style="width:60px;" src="image/product/laptop/Product-2-1.jpg" alt="">
+                    <p>لابتوب</p>
+                    </div>
+
+                     
+                    <p>250$</p>
+
+                    <div class="btn-group btn-quantity-mini">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+
+                    <p>500$</p>
+
+                </div>
+
+
+
+                </div>
+                
+                <div class="code d-flex mt-3 mb-3 gap-2">
+                 <input class="form-control w-25" type="text">
+                 <button class="btn btn-primary">تطبيق الكوبون</button>
+                </div>
+
+            </div>
+
+            
+            <div class="col-md-4">
+                <div class="summary mt-5">
+                    <h4 class="cart-product-title">ملخص سلة المشتريات</h4>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-3 card-item">
+                        <p>المجموع</p>
+                        <p>250$</p>
+                    </div>
+                    <hr>
+
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-3 card-item">
+                        <p>المجموع</p>
+                        <p>250$</p>
+                    </div>
+                    <hr>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-3 card-item ">
+                        <p>المجموع</p>
+                        <p>250$</p>
+                    </div>
+                    <hr>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-3 card-item">
+                        <p>المجموع</p>
+                        <p>250$</p>
+                    </div>
+                    <div class="d-flex flex-column flex-md-row justify-content-between mb-3 card-item">
+                        <button class="btn btn-primary">العودة للمتجر</button>
+                        <button class="btn btn-danger">الانتقال للدفع</button>
+                    </div>
+                </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- end cart -->
+
+
+
+
+
+ <!-- start slider -->
+  <section class="new-products">
+    <div class="container-fluid">
+      <h2 class="text-center section-title">أحدث المنتجات</h2>
+      <!-- Slider main container -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+          <!-- <div class="col product  mb-2 phones swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/image/download (1).jpeg" alt="product">
+              <div class="product-info">
+                <h3>سامسونجs23 </h3>
+                <p>أحدث أجهزة السامسونج وأخفها وزنا</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 250$</span>
+                  <span>450$</span>
+                </div>
+                <button style="background-color: rgba(16, 16, 84, 0.998);" class="btn btn-danger w-100 ">اضافة
+                  للسلة</button>
+              </div>
+            </div>
+
+          </div> -->
+
+          <div class="col product  mb-2 phones swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/image/product/sumsung1.jpeg" alt="product">
+              <div class="product-info">
+                <h3>سامسونج </h3>
+                <p>أحدث أجهزة السامسونج وأخفها وزنا</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 250$</span>
+                  <span>450$</span>
+                </div>
+                <button style="background-color: rgba(16, 16, 84, 0.998);" class="btn btn-danger w-100 ">اضافة
+                  للسلة</button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col product  mb-2 phones swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/image/product/sumsung2.jpeg" alt="product">
+              <div class="product-info">
+                <h3>سامسونج </h3>
+                <p>أحدث أجهزة السامسونج وأخفها وزنا</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 250$</span>
+                  <span>450$</span>
+                </div>
+                <button style="background-color: rgba(16, 16, 84, 0.998);" class="btn btn-danger w-100 ">اضافة
+                  للسلة</button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col product  mb-2 phones swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/image/product/sumsung3.jpeg" alt="product">
+              <div class="product-info">
+                <h3>سامسونج </h3>
+                <p>أحدث أجهزة السامسونج وأخفها وزنا</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 250$</span>
+                  <span>450$</span>
+                </div>
+                <button style="background-color: rgba(16, 16, 84, 0.998);" class="btn btn-danger w-100 ">اضافة
+                  للسلة</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="col product  mb-2 acc swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/image/product/camera3.jpeg" alt="product">
+              <div class="product-info">
+                <h3>سامسونج </h3>
+                <p>أحدالكاميرات وأخفها وزنا</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 250$</span>
+                  <span>450$</span>
+                </div>
+                <button style="background-color: rgba(16, 16, 84, 0.998);" class="btn btn-danger w-100 ">اضافة
+                  للسلة</button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col product  mb-2 acc swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/image/product/watches/market-watch-11 (1).jpg" alt="product">
+              <div class="product-info">
+                <h3>سامسونج </h3>
+                <p>أحدث  الساعات وأخفها وزنا</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 250$</span>
+                  <span>450$</span>
+                </div>
+                <button style="background-color: rgba(16, 16, 84, 0.998);" class="btn btn-danger w-100 ">اضافة
+                  للسلة</button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col product  mb-2  swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/image/product/laptop/Product-2-1.jpg"alt="product">
+              <div class="product-info">
+                <h3>سامسونج </h3>
+                <p>أحدث  اللابتوبات وأخفها وزنا</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 250$</span>
+                  <span>450$</span>
+                </div>
+                <button style="background-color: rgba(16, 16, 84, 0.998);" class="btn btn-danger w-100 ">اضافة
+                  للسلة</button>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="col product  mb-2 acc swiper-slide">
+            <div class="card overflow-hidden">
+              <div class="quick-icons">
+                <a href="#quick-product" data-bs-toggle="modal"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href=""><i class="fa-regular fa-heart"></i></a>
+                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+              </div>
+              <img src="/image/product/h6.jpeg" alt="product">
+              <div class="product-info">
+                <h3>سامسونج </h3>
+                <p>أحدث  السماعات وأخفها وزنا</p>
+                <div class="starts mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <div class="price mb-2">
+                  <span>السعر 250$</span>
+                  <span>450$</span>
+                </div>
+                <button style="background-color: rgba(16, 16, 84, 0.998);" class="btn btn-danger w-100 ">اضافة
+                  للسلة</button>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+        <!-- If we need pagination -->
+        <!-- <div class="swiper-pagination"></div> -->
+
+        <!-- If we need navigation buttons -->
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+
+        <!-- If we need scrollbar -->
+        <!-- <div class="swiper-scrollbar"></div> -->
+      </div>
+    </div>
+  </section>
+  <!-- end slider -->
+
+
+  <!-- start card -->
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="cart" aria-labelledby="cartLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cartLabel">سلة المشتريات</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="row row-cols-1 row-mini-card m-1">
+                <div class="col mini-card d-flex justify-content-around align-items-center">
+                    <img class="img-fluid" style="width: 100px;" src="image/product/3.jpg" alt="">
+                    <p>سامسونجs23</p>
+                    <div class="btn-group btn-quantity-mini">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+                </div>
+
+                <div class="col mini-card d-flex justify-content-around align-items-center">
+                    <img class="img-fluid" style="width: 100px;" src="image/product/4.jpg" alt="">
+                    <p>سامسونجs23</p>
+                    <div class="btn-group btn-quantity-mini">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+                </div>
+
+                <div class="col mini-card d-flex justify-content-around align-items-center">
+                    <img class="img-fluid" style="width: 100px;" src="image/product/5.jpg" alt="">
+                    <p>سامسونجs23</p>
+                    <div class="btn-group btn-quantity-mini">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+                </div>
+
+                <div class="col mini-card d-flex justify-content-around align-items-center">
+                    <img class="img-fluid" style="width: 100px;" src="image/product/6.jpg" alt="">
+                    <p>سامسونجs23</p>
+                    <div class="btn-group btn-quantity-mini">
+                        <button type="button" class="btn">+</button>
+                        <button type="button" class="btn">1</button>
+                        <button type="button" class="btn">-</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class=" d-flex flex-column gap-2">
+                <p class="alert alert-danger p-3 text-center my-3">مجموع المنتجات 750$ فقط لا غير</p>
+                <button class="btn btn-primary w-100">عرض السلة</button>
+                <button class="btn btn-danger w-100">اتمام الطلب</button>
+            </div>
+        </div>
+    </div>
+
+<!--  end card -->
+
+
+  <!-- start stor footer -->
+<footer>
+  <div class="container">
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+      <div class="col f1 mb-3">
+        <img class="img-fluid" src="/image/logo-white.png" alt="logo">
+          <p class="text-white">منصتنا تهتم بعرض افضل وارقى المنتحات وبسعر تنافسي ويناسب كل شحص مع عروض لكل منتج</p>
+          <ul class="navbar-nav text-white">
+            <li><i class="fa-solid fa-location-dot "></i>اليمن-صنعاء</li>
+            <li><i class="fa-solid fa-phone "></i> 730290507</li>
+            <li><i class="fa-solid fa-envelope "></i> re5656@gmail.com</li>
+          </ul>
+      </div>
+
+       
+        <div class="col f2 mb-3">
+          <h3>اهم الروابط</h3>
+          <ul class="navbar-nav">
+            <li><a href="">الرئيسية</a></li>
+            <li><a href=""> من نحن </a> </li>
+            <li><a href="">اتصل بتا</a> </li>
+            <li><a href="">نبذه عنا</a> </li>
+          </ul>
+        </div>
+
+         <div class="col f3 mb-3">
+          <h3>التصنيفات</h3>
+          <ul class="navbar-nav">
+            <li><a href="">الرئيسية</a></li>
+            <li><a href="">جوالات</a></li>
+            <li><a href="">حواسيب</a></li>
+            <li><a href="">سماعات</a></li>
+            
+          </ul>
+        </div>
+
+
+         <div class="col f4 mb-3">
+          <h3>النشرة البريدية</h3>
+          <p>متجرنا يهتم بالجودة ويسعى لتقديم الأفضل وتوفير كل جديدلأرضى زبائننا الكرام</p>
+       <form action="">
+        <input type="text" placeholder="الرجاء ادخال البريد" class="form-control mb-3">
+        <button class="btn btn-danger w-100">اشتراك</button>
+       </form>
+        </div>
+      
+    </div>
+
+<div class="row row-cols-1 row-cols-mad-2 mt-3">
+<div >
+  <img src="/image/payments.png" alt="">
+</div>
+
+<div class="col d-flex justify-content-end ">
+  <p class="text-white text-center">جميع الحقوق محفوظة 2025 لمنصة تعز الكترونية للمبيعات</p>
+</div>
+</div>
+
+    
+  </div>
+</footer>
+
+  <!-- < end footer-->
+    
+
+    <!-- login -->
+
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="cartLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="login">تسجيل الدخول </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="mini-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">اسم المستخدم او البريد الالكتروني</label>
+                        <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">كلمة المرور</label>
+                        <input type="password" class="form-control" id="password">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                        <label class="form-check-label" for="exampleCheck1">تذكرني</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">تسجيل الدخول</button>
+                </form>
+
+                <div class="alert alert-danger my-3 text-center">
+                    <a href="">انقر هنا في حال نسيت كلمة المرور</a>
+                </div>
+                <hr>
+
+                <div class="text-center mt-5">
+                    <i class="fa-regular fa-user fa-5x"></i>
+                    <p>لا يوجد لديك حساب ؟؟</p>
+                    <a href="" class="btn btn-danger w-100 text-white">انشاء حساب جديد</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- end slider -->
+
+
+
+
+    <!-- Modal -->
+
+    <div class="modal fade" id="quick-product" aria-hidden="true" aria-labelledby="quick-product" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered  Modal-lg ">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="quick-product">سامسونجs23 </h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+
+
+                    <div class="row row-cols-1 row-cols-md-2">
+                        <div class="col">
+                            <img class="img-fluid" src="image/product/7.jpg" alt="امسونجs23">
+                            <button class="btn btn-primary w-100">عرض كل التفاصيل</button>
+
+                        </div>
+                        <div class="col">
+                            <img width="40%" class="mt-3" src="image/samsung.png" alt="">
+                            <h1 class="modal-title fs-5 my-3">سامسونجs23 لون فضي </h1>
+                            <p class="description">errrrrrrrrrrrrrrrrrrrrrrriiiiiiiiiiiiirrrr</p>
+                            <div class="quick-reviews mb-3">
+                                <span>تقييمات المستخدمين:</span>
+                                <div class="starts mb-2  d-inline-flex">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price mb-3">
+                                <span>السعر 250$</span>
+                                <span>450$</span>
+                            </div>
+                            <div class="btns d-flex gap-2">
+                                <div class="btn-group btn-quantity">
+                                    <button type="button" class="btn">+</button>
+                                    <button type="button" class="btn">1</button>
+                                    <button type="button" class="btn">-</button>
+                                </div>
+                                <div>
+                                    <button class="btn btn-danger">أضافة للسلة</button>
+                                    <button class="btn btn-success">الشراء الان</button>
+                                </div>
+                            </div>
+
+                            <hr>
+
+                            <div class="category mb-3">
+                                <span>التصنيفات:</span>
+                                <a href="جوال سامسونج"></a>
+                            </div>
+
+                            <div class="share">
+                                <span>المشاركة:</span>
+                                <div class="share-icons d-inline-flex gap-2">
+                                    <i class="fa-brands fa-facebook"></i>
+                                    <i class="fa-brands fa-whats "></i>
+                                    <i class="fa-brands fa-instagram"></i>
+                                    <i class="fa-brands fa-x-twitter"></i>
+                                    <i class="fa-brands fa-linkedin"></i>
+                                </div>
+
+                            </div>
+
+
+                        </div>
+
+
+
+                    </div>
+
+                </div>
+            </div>
+            < <!-- <div class="modal fade" id="exampleModalToggle2" aria-hidden="true"
+                aria-labelledby="exampleModalToggleLabel2" tabindex="-1">
+                <div class="modal-dialog modal-dialog-centered Modal-lg">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="quick-product">سامسونجs23 </h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body">
+                            Hide this modal and show the first with the button below.
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-primary" data-bs-target="#exampleModalToggle"
+                                data-bs-toggle="modal">Back to
+                                first</button>
+                        </div>
+                    </div>
+                </div>
+        </div> -->
+        <!-- end products -->
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="/js/bootstrap.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="/js/script.js"></script>
+</body>
+
+</html>
